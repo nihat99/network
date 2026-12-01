@@ -40,8 +40,8 @@ their history and get `status:moved-to-core`.
 ## Releases
 
 Public release notes for FLOP services are published as [releases](../../releases), tagged
-`<service>/v<version>`, such as `rest-gateway/v1.4.0`. These releases carry notes only; their
-source archives contain this repository, not the service.
+`<service>/v<version>`, such as `rest-gateway/v1.4.0`. Releases for individual services carry
+notes only. GitHub's generated source archives contain a snapshot of this repository.
 
 - **GitHub account:** choose Watch → Custom → Releases on this repository. GitHub notifies you
   in its inbox, and by email if your notification settings allow it.
@@ -59,6 +59,14 @@ A service with its own public repository can be followed the same way. For examp
 releases, so watch that repository, add its
 [releases.atom](https://github.com/flop-labs/technocore-chat/releases.atom) to a feed reader, or run
 `/github subscribe flop-labs/technocore-chat releases` in Slack.
+
+### Testnet downloads
+
+Open the [FLOP Testnet release](https://github.com/flop-labs/network/releases/tag/testnet/v0.1.0-early.1)
+and look under **Assets** for the raw chain spec, genesis runtime Wasm, Linux amd64 node archive,
+and validator joining bundles. For each download, verify its SHA-256 against the matching
+`.sha256` file before extracting or running it. See the release notes for bundle and CLI
+version compatibility.
 
 ## Links
 
